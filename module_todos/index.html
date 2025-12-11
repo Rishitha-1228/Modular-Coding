@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Home | Modular Todos</title>
+<link rel="stylesheet" href="./styles.css" />
+<script type="module">
+import navbar from './js/components/navbar.js';
+import footer from './js/components/footer.js';
+
+
+window.addEventListener('DOMContentLoaded', () => {
+document.querySelector('#navbar').innerHTML = navbar();
+document.querySelector('#footer').innerHTML = footer();
+});
+</script>
+</head>
+<body>
+<header id="navbar"></header>
+
+
+<main class="container">
+<h1>Welcome to Modular Todos</h1>
+<p>A tiny app demonstrating ES module structure, localStorage auth, and API consumption.</p>
+
+
+<div class="cta">
+<a class="btn" href="./signup.html">Create Account</a>
+<a class="btn outline" href="./login.html">Login</a>
+</div>
+</main>
+
+
+<footer id="footer"></footer>
+</body>
+</html>
